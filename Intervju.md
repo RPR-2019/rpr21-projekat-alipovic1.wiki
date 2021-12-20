@@ -1,4 +1,4 @@
-###  Aplikacija za upravljanje rasporedima
+###  Aplikacija za kreiranje rasporeda časova
 
 1. Ko su korisnici aplikacije za upravljanje rasporedima?
 
